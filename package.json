@@ -1,0 +1,26 @@
+{
+  "name": "eco-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EcoQuiz — plataforma interativa de perguntas e respostas sobre economia sustentável.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.1",
+    "lucide-react": "^1.88.0",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.0"
+  }
+}
