@@ -1,0 +1,66 @@
+.card {
+  position: relative;
+  padding: 1.5rem 1.15rem 1.25rem;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(90deg, var(--green-500), var(--green-600), var(--green-900));
+}
+
+.category {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.35rem 0.85rem 0.35rem 0.4rem;
+  border-radius: 999px;
+  background: var(--green-100);
+  color: var(--green-800);
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 1.1rem;
+}
+
+.categoryIcon {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--green-700);
+}
+
+.question {
+  font-size: clamp(1.4rem, 4.6vw, 2.05rem);
+  font-weight: 560;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.5rem;
+  outline: none;
+}
+
+.question:focus-visible {
+  outline: 3px solid var(--green-500);
+  outline-offset: 6px;
+}
+
+.options {
+  display: grid;
+  gap: 0.7rem;
+}
+
+@media (min-width: 640px) {
+  .card {
+    padding: 2.25rem 2.25rem 2rem;
+  }
+}

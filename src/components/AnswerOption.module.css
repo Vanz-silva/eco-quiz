@@ -1,0 +1,128 @@
+.option {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 0.95rem;
+  row-gap: 0.35rem;
+  width: 100%;
+  min-height: 64px;
+  padding: 0.95rem 1.1rem;
+  text-align: left;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--line-strong);
+  background: var(--white);
+  box-shadow: var(--shadow-xs);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--ink);
+  cursor: pointer;
+  transition:
+    border-color 0.25s var(--ease),
+    background-color 0.25s var(--ease),
+    box-shadow 0.3s var(--ease),
+    opacity 0.35s var(--ease),
+    color 0.25s var(--ease);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.idle:hover {
+  border-color: rgba(25, 135, 84, 0.55);
+  box-shadow: 0 10px 24px -14px rgba(25, 135, 84, 0.55);
+}
+
+.idle:hover .letter {
+  background: var(--green-600);
+  color: var(--white);
+  border-color: var(--green-600);
+}
+
+.letter {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  border: 1px solid var(--line-strong);
+  background: var(--green-50);
+  color: var(--green-800);
+  font-size: 0.9rem;
+  font-weight: 800;
+  flex-shrink: 0;
+  transition: all 0.25s var(--ease);
+}
+
+.text {
+  min-width: 0;
+}
+
+.tag {
+  grid-column: 2;
+  justify-self: start;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* correta */
+.correct {
+  border-color: var(--green-600);
+  background: linear-gradient(90deg, #e3f6ea 0%, #f3fbf6 100%);
+  color: var(--green-950);
+  box-shadow: 0 12px 28px -16px rgba(25, 135, 84, 0.8);
+  cursor: default;
+}
+
+.correct .letter {
+  background: var(--green-600);
+  border-color: var(--green-600);
+  color: var(--white);
+}
+
+.correct .tag {
+  background: var(--green-600);
+  color: var(--white);
+}
+
+/* incorreta (escolhida) */
+.incorrect {
+  border-color: var(--alert);
+  background: var(--alert-bg);
+  color: #4a2412;
+  cursor: default;
+}
+
+.incorrect .letter {
+  background: var(--alert);
+  border-color: var(--alert);
+  color: var(--white);
+}
+
+.incorrect .tag {
+  background: #f8dccb;
+  color: var(--alert-ink);
+}
+
+/* demais alternativas após responder */
+.dimmed {
+  opacity: 0.5;
+  box-shadow: none;
+  cursor: default;
+}
+
+@media (min-width: 640px) {
+  .option {
+    grid-template-columns: auto 1fr auto;
+    padding: 1rem 1.25rem;
+    font-size: 1.02rem;
+  }
+
+  .tag {
+    grid-column: 3;
+    justify-self: end;
+  }
+}

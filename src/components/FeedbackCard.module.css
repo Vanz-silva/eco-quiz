@@ -1,0 +1,151 @@
+.card {
+  position: relative;
+  margin-top: 1rem;
+  padding: 1.35rem 1.15rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.correct {
+  background: linear-gradient(160deg, #f4fcf7 0%, #e4f7eb 100%);
+  border-color: rgba(25, 135, 84, 0.3);
+}
+
+.incorrect {
+  background: linear-gradient(160deg, #fffaf6 0%, var(--alert-bg) 100%);
+  border-color: var(--alert-line);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.9rem;
+}
+
+.statusIcon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  color: var(--white);
+}
+
+.correct .statusIcon {
+  background: linear-gradient(145deg, var(--green-500), var(--green-700));
+  box-shadow: 0 10px 20px -10px rgba(25, 135, 84, 0.9);
+}
+
+.incorrect .statusIcon {
+  background: linear-gradient(145deg, #eb915f, #c2602e);
+  box-shadow: 0 10px 20px -10px rgba(194, 96, 46, 0.8);
+}
+
+.headText {
+  flex: 1;
+  min-width: 0;
+}
+
+.kicker {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.correct .kicker {
+  color: var(--green-700);
+}
+
+.incorrect .kicker {
+  color: var(--alert-ink);
+}
+
+.title {
+  font-size: 1.45rem;
+}
+
+.points {
+  flex-shrink: 0;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: var(--green-900);
+  color: var(--white);
+  font-weight: 800;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.answer {
+  margin-bottom: 0.6rem;
+  font-size: 0.98rem;
+  color: #4a2412;
+}
+
+.answer strong {
+  color: var(--green-900);
+}
+
+.explanation {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.tip {
+  display: flex;
+  gap: 0.85rem;
+  margin-top: 1.1rem;
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--line);
+}
+
+.tipIcon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: #fff6dc;
+  color: #a77500;
+}
+
+.tipLabel {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--green-700);
+  margin-bottom: 0.15rem;
+}
+
+.tipText {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 480px) {
+  .footer > * {
+    width: 100%;
+  }
+}
+
+@media (min-width: 640px) {
+  .card {
+    padding: 1.75rem 2rem;
+  }
+}
